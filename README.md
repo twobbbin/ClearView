@@ -50,11 +50,12 @@ AI 상담 챗봇을 통해 제공하는 웹 기반 시스템입니다.
 | Category | Technologies |
 | :--- | :--- |
 | Backend | Python, FastAPI, Uvicorn |
-| Frontend | HTML, CSS, JavaScript |
+| Frontend | HTML5, CSS3, JavaScript |
+| Communication | REST API, JSON |
+| Client-side Storage | Session Storage |
 | AI / Deep Learning | TensorFlow, Keras, CNN |
-| Data Processing | NumPy, Pillow |
-| Generative AI | Gemini API |
-| Initial Chatbot | Rasa |
+| Image Processing | NumPy, Pillow |
+| Generative AI | Gemini API (Google Gen AI SDK) |
 | Version Control | Git, GitHub |
 
 <br>
